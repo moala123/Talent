@@ -1,24 +1,26 @@
 export const talents = [
   {
     id: 1,
-    title: "Amazing Guitar Solo",
-    description: "Classical guitar performance with Spanish influence",
-    image: "/images/guitar.jpg",
+    name: "John Doe",
     category: "Music",
-    author: "John Doe",
-    skills: ["Guitar", "Classical Music"],
-    social: {}
+    description: "Professional guitarist with 10 years of experience"
   },
   {
     id: 2,
-    title: "Digital Art Portfolio",
-    description: "Contemporary digital art pieces",
-    image: "/images/art.png",
+    name: "Jane Smith",
+    category: "Dance",
+    description: "Contemporary dance performer and choreographer"
+  },
+  {
+    id: 3,
+    name: "Mike Johnson",
+    category: "Photography",
+    description: "Award-winning photographer specializing in portraits"
+  },
+  {
+    id: 4,
+    name: "Sarah Williams",
     category: "Art",
-    author: "Jane Smith",
-    skills: ["Digital Art", "Design"],
-    social: {}
+    description: "Digital artist and illustrator"
   }
 ];
-
-export const categories = ["All", "Music", "Art", "Dance", "Photography", "Sports"];

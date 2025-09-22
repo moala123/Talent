@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { Link } from 'react-router-dom';
 import ThemeToggle from './ThemeToggle';
@@ -14,7 +15,7 @@ function Header() {
         <Link to="/profile" className="nav-link">Profile</Link>
         <Link to="/admin" className="nav-link">Admin</Link>
         <Link to="/signup" className="nav-link sign-up">Sign Up</Link>
-        <ThemeToggle /> {/* Keep only one theme toggle */}
+        <ThemeToggle />
       </nav>
     </header>
   );

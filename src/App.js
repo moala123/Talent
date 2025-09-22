@@ -13,7 +13,11 @@ import './styles/main.css';
 function App() {
   return (
     <ThemeProvider>
-      <Router>
+     
+       <Router future={{
+        v7_startTransition: true,
+        v7_relativeSplatPath: true
+       }}>
         <div className="app">
           <Header />
           <main className="main-content">
@@ -27,7 +31,7 @@ function App() {
           </main>
           <Footer />
         </div>
-      </Router>
+         </Router>
     </ThemeProvider>
   );
 }
